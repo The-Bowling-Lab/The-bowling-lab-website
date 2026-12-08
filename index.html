@@ -191,7 +191,6 @@
   .cross-links a{color:var(--maroon);font-weight:600;}
   .cross-links a:hover{color:var(--deep);}
 </style>
-<link rel="stylesheet" type="text/css" href="https://cdn.curator.io/6.0/curator.embed.css">
 </head>
 <body>
 
@@ -368,8 +367,8 @@
   <div class="wrap">
     <span class="eyebrow dark">Follow along</span>
     <h2>Latest from Instagram.</h2>
-    <div id="curator-feed" style="margin-top:2rem;">
-      <a href="https://curator.io" target="_blank" class="crt-logo">Powered by Curator.io</a>
+    <div id="curator-feed-default-feed-layout" style="margin-top:2rem;">
+      <a href="https://curator.io" target="_blank" class="crt-logo crt-tag">Powered by Curator.io</a>
     </div>
     <p style="margin-top:1.5rem;"><a href="https://instagram.com/the.bowlinglab" target="_blank" rel="noopener" class="link-arrow" style="color:var(--maroon);">@the.bowlinglab on Instagram →</a></p>
   </div>
@@ -382,8 +381,8 @@
     <div class="contact-grid" style="margin-top:2rem;">
       <div>
         <p style="margin-bottom:1.2rem;">Whether it's a club booking, a 1:1 session, a small group, or video analysis, get in touch and we'll sort out what's right for you.</p>
-        <p style="color:var(--blue);font-weight:600;">Josh@thebowlinglab.com.au</p>
-        <p style="color:var(--blue);font-weight:600;">0418 372 933</p>
+        <p style="color:var(--blue);font-weight:600;"><a href="mailto:Josh@thebowlinglab.com.au" style="color:inherit;">Josh@thebowlinglab.com.au</a></p>
+        <p style="color:var(--blue);font-weight:600;"><a href="tel:+61418372933" style="color:inherit;">0418 372 933</a></p>
         <p class="fine" style="margin-top:1.5rem;color:var(--light)">Spots fill fast each season · Video analysis available anywhere</p>
       </div>
       <form id="enquiry-form" action="https://formspree.io/f/xpqeypbl" method="POST">
@@ -431,7 +430,7 @@
   </div>
   <p>Specialist fast bowling coaching for clubs, players and parents · Eastern suburbs of Melbourne, video analysis available anywhere</p>
   <p style="margin-top:0.6rem;">ABN: 70 245 883 124</p>
-  <p style="margin-top:0.6rem;">Josh@thebowlinglab.com.au · 0418 372 933 · <a href="https://instagram.com/the.bowlinglab">Instagram</a></p>
+  <p style="margin-top:0.6rem;"><a href="mailto:Josh@thebowlinglab.com.au">Josh@thebowlinglab.com.au</a> · <a href="tel:+61418372933">0418 372 933</a> · <a href="https://instagram.com/the.bowlinglab">Instagram</a></p>
 </footer>
 
 <script>
@@ -496,14 +495,13 @@
 })();
 </script>
 
-<script type="text/javascript" src="https://cdn.curator.io/6.0/curator.embed.js"></script>
 <script type="text/javascript">
-var curatorWidget = new Curator.Widgets.Waterfall({
-  container: '#curator-feed',
-  feed: {
-    id: 'feed_yj0w4vdp',
-  },
-});
+/* curator-feed-default-feed-layout */
+(function(){
+var i,e,d=document,s="script";i=d.createElement("script");i.async=1;i.charset="UTF-8";
+i.src="https://cdn.curator.io/published/be674e52-8e86-4d1b-895b-a342a64c203e.js";
+e=d.getElementsByTagName(s)[0];e.parentNode.insertBefore(i, e);
+})();
 </script>
 
 </body>

@@ -20,18 +20,13 @@ Programs · 04 Video Analysis) that links out to each dedicated page, plus
 the shared About and Contact sections (kept in one place rather than
 repeated on every page).
 
-Instagram feed — added a new "Latest from Instagram" section (just above
-the contact section) wired to your Curator.io feed (feed_yj0w4vdp). One
-thing to flag honestly: you gave me the dashboard URL for that feed
-(app.curator.io/curate/...), not the literal "Get Embed Code" snippet from
-Curator's dashboard. I've built the embed using Curator's documented
-default widget code and the feed ID pulled out of that URL, which should
-be correct, but I couldn't load cdn.curator.io from here to confirm it
-actually pulls your real posts (same network restriction as the Formspree
-test below). Please check this section once the site is live — if it
-doesn't show your posts, go into your Curator.io dashboard, click "Get
-Embed Code" on that feed, and send me the exact snippet it gives you and
-I'll swap it in directly.
+Instagram feed — now wired up with your actual "Get Embed Code" snippet
+from Curator.io (the earlier version used an ID that turned out not to be
+the real one and 404'd — this one I fetched and confirmed returns a real
+feed file, "The Bowling Lab / Default feed Layout", status 200). Should
+just work now, but it's still worth a quick look once this is live, since
+I can only confirm the feed script itself loads — not what it renders with
+your actual Instagram posts behind it.
 
 Contact form — now wired up to your Formspree endpoint
 (https://formspree.io/f/xpqeypbl). It submits in the background (no page
@@ -44,9 +39,14 @@ Formspree sometimes asks you to confirm the very first real submission
 from a new site before it starts delivering automatically.
 
 Changelog (most recent first)
+  - Email and phone number are now clickable everywhere they appear (the
+    contact section and every page's footer) — tapping the email opens
+    your mail app with a new message to Josh@thebowlinglab.com.au, tapping
+    the phone number dials 0418 372 933. Previously these were just plain
+    text.
   - Added a new "Latest from Instagram" section (homepage, just above
-    Contact) wired to your Curator.io feed (feed_yj0w4vdp) — see the note
-    above about verifying it once live.
+    Contact) wired to your real Curator.io embed code — see the note
+    above.
   - Wired the contact form up to your real Formspree endpoint
     (https://formspree.io/f/xpqeypbl). Submits via background fetch with
     an inline "Thanks, got it" / error message — no page reload, no
