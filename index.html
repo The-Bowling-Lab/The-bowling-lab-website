@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Bowling Lab — Specialist Fast Bowling Coaching, Melbourne East</title>
-<meta name="description" content="Specialist fast bowling coaching for clubs, players and parents across Melbourne's eastern suburbs, plus video analysis for bowlers anywhere. Club pre-season sessions, 1:1 coaching, small groups and remote video review.">
+<meta name="description" content="Specialist fast bowling coaching for clubs, players and parents across Melbourne's eastern suburbs, plus video analysis for bowlers anywhere. 1:1 coaching, small groups, club pre-season programs and remote video review.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -88,12 +88,13 @@
   @media (max-width:780px){.stats-grid{grid-template-columns:1fr 1fr;row-gap:2rem;}}
 
   /* Pillars */
-  .pillars-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--light);margin-top:2.5rem;}
+  .pillars-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--light);margin-top:2.5rem;}
   .pillar-card{background:var(--cream);padding:2.4rem 2rem;display:flex;flex-direction:column;}
   .pillar-num{font-family:var(--font-mono);font-size:0.78rem;color:var(--blue);background:var(--deep);display:inline-block;padding:0.25rem 0.55rem;border-radius:2px;margin-bottom:1.2rem;width:fit-content;}
   .pillar-card h3{font-size:1.5rem;margin-bottom:0.7rem;}
   .pillar-card p{font-size:0.92rem;margin-bottom:1.4rem;flex-grow:1;}
-  @media (max-width:820px){.pillars-grid{grid-template-columns:1fr;}}
+  @media (max-width:900px){.pillars-grid{grid-template-columns:1fr 1fr;}}
+  @media (max-width:520px){.pillars-grid{grid-template-columns:1fr;}}
 
   /* Methodology */
   .method-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;margin-top:2.5rem;}
@@ -135,10 +136,11 @@
   .vid-geo{font-size:0.85rem;color:var(--light);margin-top:1.2rem;padding-top:1.2rem;border-top:1px solid rgba(245,240,232,0.2);}
 
   /* Who chips grouped */
-  .who-groups{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem;margin-top:2rem;}
+  .who-groups{display:grid;grid-template-columns:repeat(4,1fr);gap:2.5rem;margin-top:2rem;}
   .who-group h3{font-size:1rem;color:var(--cream);margin-bottom:0.9rem;font-family:var(--font-body);text-transform:none;font-weight:600;letter-spacing:0;}
   .chip{display:inline-block;background:rgba(245,240,232,0.1);border:1px solid rgba(245,240,232,0.25);color:var(--off);font-size:0.8rem;padding:0.4rem 0.85rem;border-radius:20px;margin:0 0.4rem 0.4rem 0;}
-  @media (max-width:820px){.who-groups{grid-template-columns:1fr;}}
+  @media (max-width:900px){.who-groups{grid-template-columns:1fr 1fr;}}
+  @media (max-width:520px){.who-groups{grid-template-columns:1fr;}}
 
   /* Testimonials */
   .testi-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-top:2rem;}
@@ -166,6 +168,12 @@
   footer .flinks{display:flex;justify-content:center;margin:1rem 0;flex-wrap:wrap;}
   footer .flinks a{margin:0 0.75rem;}
   footer .flinks a{color:var(--off);}
+  .crumb{background:var(--off);padding:0.8rem var(--pad);}
+  .crumb a{font-size:0.82rem;font-weight:600;color:var(--maroon);}
+  .crumb a:hover{color:var(--deep);}
+  .cross-links{font-size:0.88rem;color:var(--mid);}
+  .cross-links a{color:var(--maroon);font-weight:600;}
+  .cross-links a:hover{color:var(--deep);}
 </style>
 </head>
 <body>
@@ -177,43 +185,42 @@
     <a href="#" class="logo" style="display:block;"><small>THE</small><strong>BOWLING LAB</strong></a>
     <div class="navlinks">
       <a href="#how">How it works</a>
-      <a href="#one-to-one">1:1 Coaching</a>
-      <a href="#small-group">Small Group</a>
-      <a href="#club">Club Programs</a>
-      <a href="#video-analysis">Video Analysis</a>
+      <a href="one-to-one.html">1:1 Coaching</a>
+      <a href="small-group.html">Small Group</a>
+      <a href="club-programs.html">Club Programs</a>
+      <a href="video-analysis.html">Video Analysis</a>
       <a href="#about">About</a>
       <a href="#contact" class="btn">Book a session</a>
     </div>
   </div>
 </nav>
-
 <!-- HERO -->
 <section class="hero">
   <div class="wrap">
     <span class="eyebrow">Melbourne East &amp; Beyond · Pre-Season 2026/27</span>
     <h1>Specialist<br><span class="blue">fast bowling</span><br>coaching.</h1>
-    <p class="lede">Three ways to work with a specialist fast bowling coach: inside your club's program, one-on-one or in a small group, or through video analysis if you want feedback without booking a full session.</p>
+    <p class="lede">Four ways to work with a specialist fast bowling coach: inside your club's program, one-on-one, in a small group, or through video analysis if you want feedback without booking a full session.</p>
     <span class="hero-start-label">Where do you want to start?</span>
     <div class="paths">
       <div class="path-card">
         <h3>Player</h3>
         <p>1:1 and small group sessions for junior, emerging and senior bowlers who want to sharpen their game.</p>
-        <a class="link-arrow" href="#one-to-one">1:1 Coaching →</a>
+        <a class="link-arrow" href="one-to-one.html">1:1 Coaching →</a>
       </div>
       <div class="path-card">
         <h3>Parent</h3>
         <p>Specialist coaching for junior fast bowlers, tailored to their age, level and action.</p>
-        <a class="link-arrow" href="#one-to-one">View coaching options →</a>
+        <a class="link-arrow" href="one-to-one.html">View coaching options →</a>
       </div>
       <div class="path-card">
         <h3>Club coach or president</h3>
         <p>Bring specialist fast bowling coaching into your pre-season program. No extra sessions to run.</p>
-        <a class="link-arrow" href="#club">Club Programs →</a>
+        <a class="link-arrow" href="club-programs.html">Club Programs →</a>
       </div>
       <div class="path-card">
         <h3>Want quick feedback?</h3>
         <p>Get specialist eyes on your action without booking a full session, using footage you film yourself.</p>
-        <a class="link-arrow" href="#video-analysis">Video Analysis →</a>
+        <a class="link-arrow" href="video-analysis.html">Video Analysis →</a>
       </div>
     </div>
   </div>
@@ -223,7 +230,7 @@
 <section class="stats">
   <div class="wrap">
     <div class="stats-grid">
-      <div><div class="stat-num">3</div><div class="stat-label">Ways to work together</div></div>
+      <div><div class="stat-num">4</div><div class="stat-label">Ways to work together</div></div>
       <div><div class="stat-num">70%</div><div class="stat-label">Head coaching win rate</div></div>
       <div><div class="stat-num">7 days</div><div class="stat-label">Video analysis turnaround</div></div>
       <div><div class="stat-num">$50</div><div class="stat-label">Video analysis, no full session needed</div></div>
@@ -231,196 +238,40 @@
   </div>
 </section>
 
-<!-- THREE PILLARS -->
+<!-- FOUR PILLARS -->
 <section id="how">
   <div class="wrap">
-    <span class="eyebrow dark">Three ways to work together</span>
+    <span class="eyebrow dark">Four ways to work together</span>
     <h2>Same specialist coaching. Whichever format fits.</h2>
-    <p style="max-width:620px">Every format covers the same core ground, technical assessment, bowling plans, reading batters and game awareness. What changes is how it's delivered.</p>
+    <p style="max-width:620px">Every format covers the same core ground, technical assessment, bowling plans, reading batters and game awareness. What changes is how it's delivered. Each one now has its own page with the full detail.</p>
     <div class="pillars-grid">
       <div class="pillar-card">
         <span class="pillar-num">01</span>
-        <h3>1:1 &amp; Small Group</h3>
-        <p>Focused sessions for individual players or small groups, outdoors or indoors with nets included. The full hour is built entirely around you and your game.</p>
-        <a class="link-arrow" href="#one-to-one">View pricing →</a>
+        <h3>1:1 Coaching</h3>
+        <p>A private, one-on-one session built entirely around you and your action. The most popular way to work with me.</p>
+        <a class="link-arrow" href="one-to-one.html">View pricing →</a>
       </div>
       <div class="pillar-card">
         <span class="pillar-num">02</span>
-        <h3>Club Programs</h3>
-        <p>I slot into your existing indoor pre-season sessions and work with your fast bowlers in real time. No extra training night, no disruption to your program. Coaches get a written summary after every session.</p>
-        <a class="link-arrow" href="#club">See how it works →</a>
+        <h3>Small Group</h3>
+        <p>Same specialist focus, shared with one or two others at a similar level. Maximum three players.</p>
+        <a class="link-arrow" href="small-group.html">View pricing →</a>
       </div>
       <div class="pillar-card">
         <span class="pillar-num">03</span>
+        <h3>Club Programs</h3>
+        <p>I slot into your existing pre-season sessions and work with your fast bowlers in real time. No extra training night.</p>
+        <a class="link-arrow" href="club-programs.html">See how it works →</a>
+      </div>
+      <div class="pillar-card">
+        <span class="pillar-num">04</span>
         <h3>Video Analysis</h3>
-        <p>Specialist feedback on your action without the commitment of a full session. Send footage, get a breakdown back. Works just as well if you're not near Melbourne too.</p>
-        <a class="link-arrow" href="#video-analysis">See how it works →</a>
+        <p>Specialist feedback on your action without the commitment of a full session. Send footage, get a breakdown back.</p>
+        <a class="link-arrow" href="video-analysis.html">See how it works →</a>
       </div>
     </div>
   </div>
 </section>
-
-<!-- 1:1 COACHING -->
-<section id="one-to-one">
-  <div class="wrap">
-    <div class="offer-head">
-      <div>
-        <span class="eyebrow dark">01 · 1:1 Coaching</span>
-        <h2 style="max-width:520px">The most popular way to work with me.</h2>
-        <p class="lede">A private, one-on-one session built entirely around you and your action. It isn't a generic net. It's a proper technical assessment with a clear plan to take away.</p>
-      </div>
-      <a href="#contact" class="btn btn-dark">Book a session</a>
-    </div>
-
-    <p style="font-size:0.92rem;color:var(--mid);max-width:640px;margin-bottom:2rem;">Any fast or seam bowler who wants more out of their action. From juniors finding their run-up to senior club bowlers chasing more pace, better control, or a body that holds up through a full spell.</p>
-
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-bottom:2rem;">
-      <div>
-        <h3 style="font-size:1.05rem;margin-bottom:0.5rem;">45 minutes of coaching</h3>
-        <p style="font-size:0.9rem;">Each session runs about an hour. I assess your action in detail and coach you live, making targeted adjustments as you go.</p>
-      </div>
-      <div>
-        <h3 style="font-size:1.05rem;margin-bottom:0.5rem;">15 minutes of video review</h3>
-        <p style="font-size:0.9rem;">We review the video together, talk through what we found, and set out exactly what to work on next.</p>
-      </div>
-    </div>
-
-    <ul class="bullet-list">
-      <li>A full technical assessment of your bowling action</li>
-      <li>Live coaching and targeted adjustments that work within your action, not a rebuild from scratch</li>
-      <li>Video feedback, reviewed together on the day and yours to keep</li>
-      <li>Written notes to take away and work on afterwards</li>
-      <li>Travel to you, across Melbourne's eastern suburbs</li>
-    </ul>
-
-    <p style="font-size:0.92rem;max-width:620px;margin-bottom:2.2rem;">A clear read on what's working, what's holding you back, and a specific plan to practise. That clarity is what turns one session into lasting improvement.</p>
-
-    <div class="testi" style="max-width:560px;margin-bottom:2.5rem;">
-      <q>"He's had group coaching and a bit of one-on-one before, but he said he learnt more in one hour with Josh than all his previous bowling lessons combined."</q>
-      <cite>Parent of a junior bowler</cite>
-    </div>
-
-    <div class="price-box" style="max-width:560px;">
-      <div class="price-row"><div><span class="plabel">Outdoor</span><span class="pnote">Local park or oval, travel included</span></div><span class="pval">$90</span></div>
-      <div class="price-row"><div><span class="plabel">Indoor</span><span class="pnote">Booked facility, travel and net hire included</span></div><span class="pval">$110</span></div>
-      <p class="fine">Ask about a discounted rate for cash payment. Eastern suburbs of Melbourne only.</p>
-    </div>
-  </div>
-</section>
-
-<!-- SMALL GROUP -->
-<section id="small-group" class="on-off">
-  <div class="wrap">
-    <div class="offer-head">
-      <div>
-        <span class="eyebrow dark">02 · Small Group</span>
-        <h2 style="max-width:520px">Same specialist focus, shared with a mate or two.</h2>
-        <p class="lede">Train alongside one or two others at a similar level. You get the same technical eye and live coaching, split across the group, with the shared cost that comes with it and the edge of bowling next to your mates. Maximum three players.</p>
-      </div>
-      <a href="#contact" class="btn">Book a session</a>
-    </div>
-
-    <div class="price-box">
-      <div class="price-row"><div><span class="plabel">Outdoor · 2 players</span><span class="pnote">~$65 per player</span></div><span class="pval">$130</span></div>
-      <div class="price-row"><div><span class="plabel">Outdoor · 3 players</span><span class="pnote">~$53 per player</span></div><span class="pval">$160</span></div>
-      <div class="price-row"><div><span class="plabel">Indoor · 2 players</span><span class="pnote">~$75 per player, net hire included</span></div><span class="pval">$150</span></div>
-      <div class="price-row"><div><span class="plabel">Indoor · 3 players</span><span class="pnote">~$60 per player, net hire included</span></div><span class="pval">$180</span></div>
-      <p class="fine">Maximum 3 players per small group session. Eastern suburbs of Melbourne only.</p>
-    </div>
-  </div>
-</section>
-
-<!-- CLUB PROGRAMS -->
-<section id="club" class="on-dark">
-  <div class="wrap">
-    <div class="offer-head">
-      <div>
-        <span class="eyebrow">03 · Club Programs</span>
-        <h2 style="max-width:520px">Zero disruption, pre-season and in-season.</h2>
-        <p class="lede">I come to your venue and work with your fast bowlers inside the sessions you're already running. Coaches receive a written summary after every session to keep reinforcing it through pre-season.</p>
-      </div>
-      <a href="#contact" class="btn">Enquire for your club</a>
-    </div>
-
-    <div class="steps">
-      <div class="step">
-        <span class="stepnum">01</span>
-        <h3>Book a session</h3>
-        <p>Get in touch and we'll work out what suits your program and squad size.</p>
-      </div>
-      <div class="step">
-        <span class="stepnum">02</span>
-        <h3>We come to you</h3>
-        <p>I come to your venue, training night, oval or indoor facility. Travel included across Melbourne's eastern suburbs.</p>
-      </div>
-      <div class="step">
-        <span class="stepnum">03</span>
-        <h3>Bowlers leave with a plan</h3>
-        <p>Every bowler gets individual feedback. Coaches receive a written summary to reinforce it through pre-season.</p>
-      </div>
-    </div>
-
-    <div class="price-box">
-      <div class="price-row"><div><span class="plabel">1 Session</span><span class="pnote">Technique assessment, good for trying it out first</span></div><span class="pval">$200</span></div>
-      <div class="price-row"><div><span class="plabel">3 Sessions</span><span class="pnote">Technique, game plan, and reading the batter</span></div><span class="pval">$510</span></div>
-      <div class="price-row"><div><span class="plabel">Full Pre-Season · 5 Sessions</span><span class="pnote">Adds a video review session and a pre-season closer under fatigue</span></div><span class="pval">$750</span></div>
-      <p class="fine">Discounts built into every tier above a single session. Limited pre-season availability.</p>
-    </div>
-
-    <div id="tuesday-nights" style="margin-top:2.5rem;padding-top:2.5rem;border-top:1px solid rgba(245,240,232,0.2);">
-      <span class="eyebrow">In-season add-on</span>
-      <h3 style="color:var(--cream);font-size:1.4rem;margin-bottom:0.6rem;">Tuesday night sessions, through the season</h3>
-      <p style="max-width:600px;margin-bottom:1.6rem;">Once the season's underway, I slot back into your regular Tuesday training. Pre-season plans are one thing, you only find out what actually needs work once there's a real batter and a real game on Saturday. Built on the plans from pre-season, not starting fresh.</p>
-      <div class="price-box">
-        <div class="price-row"><div><span class="plabel">Casual visit</span><span class="pnote">One Tuesday night, booked as needed</span></div><span class="pval">$130</span></div>
-        <div class="price-row"><div><span class="plabel">Block of four</span><span class="pnote">Spaced out across the season</span></div><span class="pval">$480</span></div>
-        <p class="fine">Only available to clubs who've completed a pre-season block. Not sold as a standalone.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-
-<!-- VIDEO ANALYSIS -->
-<section id="video-analysis" class="on-off">
-  <div class="wrap">
-    <span class="eyebrow dark">04 · Video Analysis</span>
-    <h2 style="max-width:560px">Specialist feedback, without the full session.</h2>
-    <p class="lede" style="margin-bottom:2.5rem;">Not every bowler wants to commit to a full session to get started. Video analysis gives you the same specialist eye on your action, using footage you film yourself, no booking required.</p>
-
-    <div class="vid-grid">
-      <div>
-        <div class="vid-steps">
-          <div class="vid-step">
-            <span class="n">01</span>
-            <div><h3>Filming guide</h3><p>Clear instructions on what to capture: side-on and rear-angle footage of your full run-up, filmed in landscape with good light.</p></div>
-          </div>
-          <div class="vid-step">
-            <span class="n">02</span>
-            <div><h3>Frame-by-frame breakdown</h3><p>Your action reviewed in slow motion, with key positions through the run-up, load and release examined in detail.</p></div>
-          </div>
-          <div class="vid-step">
-            <span class="n">03</span>
-            <div><h3>Recorded analysis</h3><p>A video response talking you through exactly what's being seen, in plain terms, against the footage itself.</p></div>
-          </div>
-          <div class="vid-step">
-            <span class="n">04</span>
-            <div><h3>Priority list</h3><p>A short, specific list of what to work on first. One or two changes, not ten, so it's something you can actually act on.</p></div>
-          </div>
-        </div>
-      </div>
-      <div class="vid-price">
-        <div class="amount">$50</div>
-        <div class="turnaround">Delivered via a private link within 7 days</div>
-        <a href="#contact" class="btn" style="margin-top:1.6rem;">Book video analysis</a>
-        <p class="vid-geo">A practical, low-commitment way to get feedback from a specialist coach, whether you're local and short on time or based well outside Melbourne's eastern suburbs.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-
 
 <!-- WHO IT'S FOR -->
 <section class="on-maroon">
@@ -429,12 +280,16 @@
     <h2 style="color:var(--cream);max-width:600px">Any fast bowler who wants to head into the season with a plan.</h2>
     <div class="who-groups">
       <div class="who-group">
-        <h3>Club Programs</h3>
-        <span class="chip">Club coaches &amp; presidents</span><span class="chip">1st &amp; 2nd XI bowlers</span><span class="chip">Academy program bowlers</span>
+        <h3>1:1 Coaching</h3>
+        <span class="chip">Junior players</span><span class="chip">Senior club players</span><span class="chip">Emerging quicks</span>
       </div>
       <div class="who-group">
-        <h3>1:1 &amp; Small Group</h3>
-        <span class="chip">Junior players</span><span class="chip">Senior club players</span><span class="chip">Emerging quicks</span><span class="chip">Mates splitting a session</span>
+        <h3>Small Group</h3>
+        <span class="chip">Mates splitting a session</span>
+      </div>
+      <div class="who-group">
+        <h3>Club Programs</h3>
+        <span class="chip">Club coaches &amp; presidents</span><span class="chip">1st &amp; 2nd XI bowlers</span><span class="chip">Academy program bowlers</span>
       </div>
       <div class="who-group">
         <h3>Video Analysis</h3>
@@ -531,12 +386,14 @@
   </div>
 </section>
 
+
+
 <footer>
   <div class="logo" style="justify-content:center;display:flex;flex-direction:column;align-items:center;margin-bottom:0.5rem;">
     <strong style="color:var(--off)">THE BOWLING LAB</strong>
   </div>
   <div class="flinks">
-    <a href="#how">How it works</a><a href="#one-to-one">1:1 Coaching</a><a href="#small-group">Small Group</a><a href="#club">Club Programs</a><a href="#video-analysis">Video Analysis</a><a href="#about">About</a><a href="#contact">Book</a>
+    <a href="#how">How it works</a><a href="one-to-one.html">1:1 Coaching</a><a href="small-group.html">Small Group</a><a href="club-programs.html">Club Programs</a><a href="video-analysis.html">Video Analysis</a><a href="#about">About</a><a href="#contact">Book</a>
   </div>
   <p>Specialist fast bowling coaching for clubs, players and parents · Eastern suburbs of Melbourne, video analysis available anywhere</p>
   <p style="margin-top:0.6rem;">ABN: 70 245 883 124</p>
