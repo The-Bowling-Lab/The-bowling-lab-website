@@ -1,50 +1,44 @@
 THE BOWLING LAB — HOMEPAGE REWORK
-==================================
+Changelog (most recent first)
 
-What's in this file:
-- Complete homepage rebuilt around three co-equal pillars: Club Programs,
-  1:1 & Small Group, and Video Analysis
-- Colors, fonts and spacing pulled directly from the live site's CSS
-  (maroon #4A0F1C / #6B1A2A, cream #F5F0E8, blue accent #A8C8E0,
-  Barlow Condensed + Inter + DM Mono)
-- 1:1 pricing lists what's included (travel, video analysis, write-up,
-  net hire) plus a $70 no-travel outdoor rate
-- Club pricing shows all three tiers (1 / 3 / 5 session) instead of just
-  "From $200"
-- Tuesday night in-season sessions added under Club Programs
-- Video analysis section, positioned as low-commitment feedback rather
-  than a geography-only offer, $50, delivered via private link, 7 days
-- Wandin Cricket Club testimonial attributed by name (confirmed cleared
-  with their head coach)
-- Real about photo embedded directly in the HTML as base64, no separate
-  image file needed for it to display
+[Restructure] Reordered the page so individual/group coaching leads, not club programs:
+  Hero -> 1:1 Coaching -> Small Group -> Club Programs -> Video Analysis -> About
+  - Split the old combined "1:1 & Small Group" section into two standalone sections.
+  - 1:1 Coaching (id="one-to-one") fully rewritten: who it's for, how the hour runs
+    (45 min coaching / 15 min video review), a 5-point inclusions list, a new
+    testimonial from a parent of a junior bowler, and pricing of Outdoor $90 /
+    Indoor $110 (net hire included) with a soft, non-numeric mention of a cash
+    discount ("Ask about a discounted rate for cash payment") rather than
+    printing $80 anywhere on the page.
+  - New Small Group section (id="small-group") with its own pricing table
+    (Outdoor 2p $130 / 3p $160, Indoor 2p $150 / 3p $180, net hire included
+    on indoor).
+  - Club Programs and Video Analysis content unchanged, just moved and
+    renumbered (03 and 04).
+  - Hero path cards reordered to Player / Parent / Club coach or president /
+    Want quick feedback, with updated Player copy.
+  - Pillar overview cards reordered to match (1:1 & Small Group / Club
+    Programs / Video Analysis).
+  - About section rewritten with Josh's playing record (left-arm opener,
+    2nd XI Fitzroy Doncaster Victorian Premier Cricket, 2x Wonga Park bowling
+    average, 1x RDCA competition bowling average) and an explicit line
+    naming his day job as a paediatric occupational therapist. Real headshot
+    photo kept in place.
+  - Nav and footer links updated to include Small Group.
 
-Fixed in critical review pass:
-- Nav "Book a session" button text was nearly invisible (a CSS
-  specificity bug made it inherit the nav's off-white text color instead
-  of its own dark maroon)
-- "View pricing" / "See how it works" links inside the three pillar
-  cards were low-contrast light blue on a cream background, now maroon
-- Testimonial quote marks were doubling up (both the HTML tag and the
-  typed text were adding quotation marks), now shows single quotes
-- 1:1 pricing intro line said every session includes travel and net
-  hire, directly above the one option that excludes both, reworded to
-  be accurate
-- Removed an invented "Australia-wide" claim from the footer
-
-Still worth doing before this goes live:
-- This is a standalone file, not merged into your existing site's file
-  structure. Whoever implements it will be pasting these sections into
-  your current templates rather than replacing a file wholesale.
-- All page content was written from the live site at time of writing.
-  Worth a quick check that nothing's changed there since, if time has
-  passed before this gets implemented.
-
-Second critical pass:
-- Nav and footer links relied entirely on flexbox "gap" for spacing.
-  Modern browsers support this fine, but it's the one failure mode
-  where an unsupported context turns navigation into an unreadable
-  run-together string. Replaced with margin-based spacing so there's
-  no single point of failure, no visible change in a normal browser.
-- Everything else from the last review (contrast, pricing, quotes,
-  photo) re-checked and still holding.
+[Prior work, carried over]
+  - Exact brand tokens pulled live from thebowlinglab.com.au (maroon/cream/
+    Barlow Condensed system).
+  - Fixed invisible pricing labels (cream-on-cream), invisible nav button
+    text (CSS specificity), low-contrast pillar-card arrow links, doubled
+    quotation marks on testimonials.
+  - Added real Wandin Cricket Club head-coach testimonial and a 1st XI
+    player testimonial (attributed by role only, pending confirmed
+    permission to use a name).
+  - Added Tuesday night in-season add-on pricing under Club Programs.
+  - Added a $70 no-travel 1:1 rate (later removed when 1:1 pricing was
+    rebuilt into the Outdoor/Indoor split above).
+  - Added "Where did you hear about me?" field to the contact form.
+  - Embedded a real headshot photo (base64) in the About section.
+  - Defensive CSS: replaced flex `gap`-only spacing in the nav and footer
+    with margin-based spacing as a fallback.
