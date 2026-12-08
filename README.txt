@@ -39,6 +39,36 @@ Formspree sometimes asks you to confirm the very first real submission
 from a new site before it starts delivering automatically.
 
 Changelog (most recent first)
+  - Did a full design pass across all 5 pages and fixed two more things
+    I found while looking:
+    1. 1:1 Coaching and Small Group had a big empty gap down the right
+       side of the page on desktop — content was sitting in a container
+       wider than it needed, so everything read as a narrow left-aligned
+       column with dead space next to it, and the "Book a..." button at
+       the top looked like it was floating in that empty space rather
+       than belonging to the text next to it. Tightened the content width
+       on those two pages so they read as an intentional, centered column
+       (Club Programs and Video Analysis weren't affected — they already
+       use the full width properly with real multi-column content).
+    2. The small fine-print line under both Club Programs pricing boxes
+       ("Discounts built into every tier...", "Only available to clubs
+       who've...") was rendering in a colour almost the same as its own
+       background — legible if you squinted, but functionally invisible
+       at a glance. It was inheriting a text colour meant for dark
+       backgrounds even though the pricing box itself is a light card.
+       Darkened it to a proper readable grey, confirmed against both
+       the Club Programs and 1:1/Small Group pricing boxes.
+  - Removed the "4 / 70% / 7 days / $50" stats banner that sat right under
+    the hero. On review it was mostly dead weight: "4 ways to work
+    together" and "$50 / 7 days" were already said elsewhere (the hero
+    text and the Video Analysis page), so the only stat actually doing
+    work was the 70% win rate — and it was getting lost in a flat band
+    with generous empty padding, in the prime spot right after the hero,
+    making the page pause right when it should carry you into the offer
+    grid. Moved that one real stat ("70% win rate as head coach, Wonga
+    Park") into the About section as a new "As a coach" line, next to
+    your existing playing-record stats, where it reads as earned
+    credibility instead of a banner number with no context.
   - Email and phone number are now clickable everywhere they appear (the
     contact section and every page's footer) — tapping the email opens
     your mail app with a new message to Josh@thebowlinglab.com.au, tapping
